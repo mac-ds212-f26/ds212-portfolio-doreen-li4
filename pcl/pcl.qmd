@@ -2,74 +2,77 @@
 title: "Pre-Class Learning Summaries"
 ---
 
-## R
-
-**Sep. 10- File System**
+##**Sep. 10- File System**
 
 ![](Mindmap-pcl-1.png)
 
 
-**Sep.13- Adv Data Viz**
+##**Sep.13- Adv Data Viz**
 
 ![](Mindmap-pcl-2.png)
 
 
-**Sep.15- Adv Spatial Viz**
+##**Sep.15- Adv Spatial Viz**
 
 ![](Mindmap-pcl-3.png)
 
 
-**Sep.22 - Adv wrangle I**
+##**Sep.22 - Adv wrangle I**
 
 ![](Mindmap-pcl-4.png)
 
 
-**Sep.27 - Adv wrangle II**
+##**Sep.27 - Adv wrangle II**
 
 ![](Notes-pcl-5.png)
 
 
-**Oct.1 - Missing Data**
+##**Oct.1 - Missing Data**
 
 ![](Notes-pcl-6.png)
 
 
-**Oct.3 - Functions**
+##**Oct.3 - Functions**
 
 ![](Notes-pcl-7.png)
 
 
-**Oct.8 - R Base**
+##**Oct.8 - R Base**
 
 ![](Notes-pcl-8.png)
 
 
-**Oct.11 - Iteration**
+##**Oct.11 - Iteration**
 
 ![](Notes-pcl-9.png)
 
 
-**Oct.22 - APIs I**
+##**Oct.22 - APIs I**
 
 ![](Notes-pcl-11.png)
 
 
-**Oct.25 - APIs II**
+##**Oct.25 - APIs II**
 
 ![](Notes-pcl-12.png)
 
 
-**Oct.29 - Web Scraping**
+##**Oct.29 - Web Scraping**
 
 ![](Notes-pcl-13.png)
 
 
-**Oct.31 - Databases & SOL**
+##**Oct.31 - Databases & SOL**
 
 ![](Notes-pcl-14.png)
 
 
-**Nov.8 - Effective Viz**
+##**Nov.8 - Effective Viz**
 
 ![](Notes-pcl-15.png)
+
+
+##**Nov.10 - Interactive Viz**
+
+![](Notes-pcl-16.png)
 
